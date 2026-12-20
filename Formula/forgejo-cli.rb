@@ -1,9 +1,9 @@
 class ForgejoCli < Formula
   desc "CLI tool for interacting with Forgejo, with gh-style --attach"
   homepage "https://github.com/mm53bar/forgejo-cli"
-  url "https://github.com/mm53bar/forgejo-cli/archive/refs/tags/v0.7.0-homelab.1.tar.gz"
-  version "0.7.0-homelab.1"
-  sha256 "e69c97725b659e5bb4012bd08d4b364709034d89a4988cb6d6f2a36e49d99d8b"
+  url "https://github.com/mm53bar/forgejo-cli/archive/refs/tags/v0.7.0-homelab.2.tar.gz"
+  version "0.7.0-homelab.2"
+  sha256 "31cb7edad67c641aa25eaa0254a5a840ab624ddb707131f65c51f263899e0697"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/mm53bar/forgejo-cli.git", branch: "homelab"
 
